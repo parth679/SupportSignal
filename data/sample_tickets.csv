@@ -1,0 +1,6 @@
+external_ticket_id,customer_name,subject,body_text,created_at
+TCK-1001,Alice Smith,Cannot access my account,I have been trying to log in all morning but it keeps saying invalid password. I need this fixed urgently.,2024-05-01 08:30:00
+TCK-1002,Bob Jones,Where is my refund?,You guys charged me twice last week and I still haven't received my money back. This is unacceptable.,2024-05-01 09:15:00
+TCK-1003,Charlie Davis,Feature request: Dark mode,Hey team love the app! Would be great if you could add a dark mode in the next update.,2024-05-01 10:00:00
+TCK-1004,Diana Prince,Server keeps crashing,Every time I try to upload a file larger than 5MB the whole system crashes and gives me an Error 500.,2024-05-01 11:45:00
+TCK-1005,Evan Wright,Billing address update,Please update my billing address to 123 Main St. Thanks.,2024-05-01 13:20:00
